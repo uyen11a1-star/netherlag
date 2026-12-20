@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.netherlag.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "MagmaBlockMixin",
+    "MobEntityMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

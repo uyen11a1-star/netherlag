@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "netherlag",
+  "version": "${version}",
+  "name": "Nether Lag Fix",
+  "description": "Giảm lag ở Nether: tối ưu khối magma và pigman (zombified piglin) bằng nhiều hệ thống nhẹ, cấu hình được.",
+  "authors": ["NetherLag contributors"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.netherlag.NetherLagMod"]
+  },
+  "mixins": [
+    "netherlag.mixins.json",
+    { "config": "netherlag.client.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "~1.21.10",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
