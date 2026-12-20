@@ -26,7 +26,7 @@ public abstract class MobEntityMixin {
 			return;
 		}
 		World world = self.getEntityWorld();
-		if (world.isClient) {
+		if (world.isClient()) {
 			return;
 		}
 		// Đang tức giận, có mục tiêu hoặc đang tấn công: luôn chạy AI đầy đủ.
